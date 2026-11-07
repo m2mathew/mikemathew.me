@@ -8,11 +8,17 @@ eleventyNavigation:
   parent: Home
 ---
 
+### Presto Travel
+
+[website](https://www.presto-travel.com)
+
+Started in 2026 as a sibling company to Presto Assistant, Presto Travel provides a platform for planning and booking group travel experiences. We aim to help time-constrained directors by taking care of the logistics and performance details — they can focus on teaching!
+
 ### Presto Assistant
 
-[website](https://presto-assistant.com)
+[website](https://www.presto-assistant.com)
 
-Presto Assistant is a modern and secure web-based tool for performing arts administrators and teachers. Use a one-stop app to stay organized with student contacts, inventory/library/uniform management, financial features like online payments for fees, and much more. Save time so you can get back to teaching or go home earlier.
+Started in 2019, Presto Assistant is a modern and secure web-based tool for performing arts administrators and teachers. Use a one-stop app to stay organized with student contacts, inventory/library/uniform management, financial features like online payments for fees, and much more. Save time so you can get back to teaching or go home earlier.
 
 Presto Assistant serves all performing arts programs including band, choir, dance, orchestra, and theater.
 

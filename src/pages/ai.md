@@ -10,7 +10,6 @@ eleventyNavigation:
 
 My goal for this project is to be human-made as much as possible. As such, I write the words here, no robots involved.
 
-
 I don't use AI for:
 - Writing words
 - Images
