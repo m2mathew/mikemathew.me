@@ -35,7 +35,9 @@ eleventyNavigation:
 - [Visual Studio Code](https://code.visualstudio.com/)
   - My go-to code editor, though I toy with the idea of using [WebStorm](https://www.jetbrains.com/webstorm/).
 - [Arc Browser](https://arc.net/)
-  - This browser immediately clicked with me.
+  - This browser immediately clicked with me. Alas, it is [coming to an end](https://arc.net/#faq) in Dec 2026
+- [Zen Browser](https://zen-browser.app/)
+  - Firefox under the hood. Otherwise it's giving Arc vibes.
 - [DataGrip](https://www.jetbrains.com/datagrip/) by JetBrains
   - I work in PostgreSQL a bunch, and this app helps me query the databases.
 - [Warp](https://www.warp.dev/) terminal
