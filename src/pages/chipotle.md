@@ -17,3 +17,4 @@ If you're picking up some Chipotle, here's my order:
 - Shredded cheese
 - Little bit of lettuce
 - Medium salsa on the side
+- Small chips
