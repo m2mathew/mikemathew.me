@@ -21,16 +21,16 @@
     "luxon": "3.7.2",
     "markdown-it-github-alerts": "1.0.1",
     "markdown-it-image-figures": "2.1.1",
-    "marked": "18.0.9",
+    "marked": "18.3.0",
     "slugify": "1.6.9"
   },
   "devDependencies": {
     "@11ty/eleventy-navigation": "1.0.5",
     "husky": "9.1.7",
-    "lint-staged": "17.3.0",
-    "markdown-it": "15.0.0",
+    "lint-staged": "17.6.3",
+    "markdown-it": "15.0.3",
     "markdown-it-footnote": "4.0.0",
-    "prettier": "3.9.6"
+    "prettier": "3.10.1"
   },
   "lint-staged": {
     "config/**/*.js": "prettier --write --ignore-unknown"
