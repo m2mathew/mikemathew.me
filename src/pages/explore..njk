@@ -7,31 +7,47 @@ eleventyNavigation:
   key: Explore
   parent: Home
 ---
+<h3>Meta</h3>
 
-{%- for page in site.explore.stuff -%}
-<div class="post-list-item">
-    <div class="post-list-item--data">
+<ul>
+{%- for page in site.explore.meta -%}
+<li class="post-list-item">
+    <span>
         <a href="{{ page.link }}">{{ page.title }}</a>
-        <hr>
-    </div>
-    <div class="post-list-item--excerpt">
-      <p><em>{{ page.description }}</em></p>
-    </div>
-</div>
+    </span> —
+    <span class="post-list-item--excerpt">
+      <em>{{ page.description }}</em>
+    </span>
+</li>
+{%- endfor -%}
+</ul>
+
+<h3>Writing & Work Stuff</h3>
+
+<ul>
+{%- for page in site.explore.stuff -%}
+<li class="post-list-item">
+    <span>
+        <a href="{{ page.link }}">{{ page.title }}</a>
+    </span> —
+    <span class="post-list-item--excerpt">
+      <em>{{ page.description }}</em>
+    </span>
+</li>
 {% if page.more %}
   {%- for more in page.more -%}
-    <div class="post-list-item post-list-item--more">
-      <div class="post-list-item--data">
+    <li class="post-list-item post-list-item--more">
+      <span>
           <a href="{{ more.link }}">{{ more.title }}</a>
-          <hr>
-      </div>
-      <div class="post-list-item--excerpt">
-        <p><em>{{ more.description }}</em></p>
-      </div>
-    </div>
+      </span> —
+      <span class="post-list-item--excerpt">
+        <em>{{ more.description }}</em>
+      </span>
+    </li>
   {% endfor %}
 {% endif %}
 {%- endfor -%}
+</ul>
 
 <h3>Slash Pages</h3>
 
@@ -39,14 +55,15 @@ eleventyNavigation:
   <small><em><a href="https://slashpages.net">What are slash pages?</a></em></small>
 </p>
 
+<ul>
 {%- for page in site.explore.slash -%}
-<div class="post-list-item">
-    <div class="post-list-item--data">
+<li class="post-list-item">
+    <span>
         <a href="{{ page.link }}">/{{ page.title }}</a>
-        <hr>
-    </div>
-    <div class="post-list-item--excerpt">
-      <p><em>{{ page.description }}</em></p>
-    </div>
-</div>
+    </span> —
+    <span class="post-list-item--excerpt">
+      <em>{{ page.description }}</em>
+    </span>
+</li>
 {%- endfor -%}
+</ul>

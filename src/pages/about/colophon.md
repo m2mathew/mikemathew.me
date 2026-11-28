@@ -27,6 +27,5 @@ RSS is a work in progress, but it will be set up soon!
 5. `code .` to open the project in Visual Studio Code
 6. _[type, type, type]_
 7. Save work and commit
-8. `git push`
-9. Bump the version and run `npm i` again
-10. Push to remote, which auto-kicks off a new build in Netlify.
+8. Bump the version and run `npm i` again
+9. Push to remote, which auto-kicks off a new build in Netlify.

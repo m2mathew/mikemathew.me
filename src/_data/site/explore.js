@@ -1,12 +1,19 @@
 export default function() {
 	return {
-		stuff: [
+    meta: [
+      {
+        title: 'About',
+        link: '/about',
+        description: 'Learn about Mike',
+        icon: 'about',
+      },
 			{
-				title: 'About',
-				link: '/about',
-				description: 'Learn about Mike',
-				icon: 'about',
+				title: 'colophon',
+				link: '/about/colophon',
+				description: 'How this site is made',
 			},
+    ],
+		stuff: [
 			{
 				title: 'Blog',
 				link: '/blog',
@@ -42,12 +49,12 @@ export default function() {
 			// 	description: 'Every post from my blog, notes, links, and Almanac',
 			// 	icon: 'everything',
 			// },
-			{
-				title: 'Subscribe',
-				link: '/subscribe',
-				description: 'Subscribe to posts from this site',
-				icon: 'rss',
-			},
+			// {
+			// 	title: 'Subscribe',
+			// 	link: '/subscribe',
+			// 	description: 'Subscribe to posts from this site',
+			// 	icon: 'rss',
+			// },
 			{
 				title: 'Projects',
 				link: '/projects',
@@ -169,7 +176,7 @@ export default function() {
 			{
 				title: 'blank',
 				link: '/blank',
-				description: '',
+				description: 'Nothing here',
 			},
 		],
 	}
