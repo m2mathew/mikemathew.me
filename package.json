@@ -10,7 +10,8 @@
     "prepare": "husky",
     "prettier": "npx prettier ./config --write",
     "start": "./node_modules/.bin/eleventy --serve --quiet",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "validate:rss": "node scripts/validate-xml-feed.js"
   },
   "keywords": [],
   "author": "Mike Mathew",
