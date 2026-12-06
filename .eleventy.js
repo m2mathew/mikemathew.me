@@ -1,3 +1,5 @@
+import { feedPlugin } from "@11ty/eleventy-plugin-rss";
+
 import collections from './config/collections.js';
 import filters from './config/filters/filters.js';
 import dateFilters from './config/filters/date.js';
@@ -67,6 +69,27 @@ export default (async function (eleventyConfig) {
   Object.keys(indiewebFilters).forEach(filterName => {
       eleventyConfig.addFilter(filterName, indiewebFilters[filterName])
   })
+
+  // RSS feed
+  eleventyConfig.addPlugin(feedPlugin, {
+		type: "rss", // or "atom", "json"
+		outputPath: "/feed.xml",
+		collection: {
+			name: "posts", // iterate over `collections.posts`
+			limit: 0,     // 0 means no limit
+			sort: "descending",  // or "descending", "ascending"
+		},
+		metadata: {
+			language: "en",
+			title: "Posts by Mike Mathew",
+			subtitle: "Musings on technology, music, education, and more.",
+			base: "https://mikemathew.me/",
+			author: {
+				name: "Mike Mathew",
+				email: "drumsensei@omg.lol",
+			}
+		}
+	});
 
   eleventyConfig.configureErrorReporting({ allowMissingExtensions: true });
 
