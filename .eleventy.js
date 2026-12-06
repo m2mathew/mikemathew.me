@@ -83,7 +83,7 @@ export default (async function (eleventyConfig) {
 			language: "en",
 			title: "Posts by Mike Mathew",
 			subtitle: "Musings on technology, music, education, and more.",
-			base: "https://mikemathew.me/",
+			base: "https://mikemathew.me/subscribe/posts",
 			author: {
 				name: "Mike Mathew",
 				email: "drumsensei@omg.lol",
