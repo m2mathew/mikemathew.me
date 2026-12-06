@@ -73,7 +73,7 @@ export default (async function (eleventyConfig) {
   // RSS feed
   eleventyConfig.addPlugin(feedPlugin, {
 		type: "rss", // or "atom", "json"
-		outputPath: "/feed.xml",
+		outputPath: "/subscribe/posts/feed.xml",
 		collection: {
 			name: "posts", // iterate over `collections.posts`
 			limit: 0,     // 0 means no limit

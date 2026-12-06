@@ -18,7 +18,7 @@ Subscribe with the following feeds:
 
 - **Posts**:
   <!-- - [Atom](/subscribe/posts/atom.xml) -->
-  - [RSS](/subscribe/posts/rss.xml)
+  - [RSS](/subscribe/posts/feed.xml)
   <!-- - [JSON Feed](/subscribe/posts/feed.json) -->
 <!-- - **Links**: [Atom](/subscribe/links/atom.xml), [RSS](/subscribe/links/rss.xml) or [JSON Feed](/subscribe/links/feed.json) -->
 
