@@ -22,3 +22,7 @@ footer.main {
 .footer-buttons img {
     image-rendering: pixelated;
 }
+
+.counter {
+    font-family: var(--mono);
+}
