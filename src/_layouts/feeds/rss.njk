@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <?xml-stylesheet href="/subscribe/styles.xsl" type="text/xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:base="https://mikemathew.me" xmlns:atom="http://www.w3.org/2005/Atom">
+<script src="/assets/js/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
   <channel>
     <docs>https://mikemathew.me/subscribe/{{ name | toLowerCase }}/rss.xml</docs>
     <title>Mike Mathew • {{ name }} • RSS Feed</title>
     <link>https://mikemathew.me</link>
     <description>{{ site.config.description }}</description>
-    <language>en-gb</language>
+    <language>en</language>
     {%- for post in collections[collectionName].slice(0, 50) -%}
     {% set absolutePostUrl %}{{ post.url | url | absoluteUrl(metadata.url) }}{% endset %}
       <item>

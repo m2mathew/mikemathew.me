@@ -1,0 +1,50 @@
+@import "_reset.css"; /* https: //andy-bell.co.uk/a-modern-css-reset/ */
+@import "_variables.css";
+
+p {
+    margin: 0.5em 0;
+}
+
+h2, h3 {
+    margin: 1em 0 0 0;
+}
+
+.rss-feed {
+    padding: 10px 20px;
+    background-color: var(--dark);
+    /* todo rasa */
+    color: var(--light);
+    margin: 0 auto;
+    max-width: 800px;
+    font-family: system-ui, sans-serif;
+    font-weight: normal;
+}
+
+.nav__notice {
+    background-color: var(--primary);
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+a {
+    color: var(--primary);
+}
+
+a:hover {
+    color: var(--light);
+}
+
+.nav__notice a {
+    color: white;
+    font-weight: bold;
+}
+
+.summary {
+    font-style: italic;
+}
+
+code {
+    font-size: 1.2em;
+    word-break: break-all;
+}
